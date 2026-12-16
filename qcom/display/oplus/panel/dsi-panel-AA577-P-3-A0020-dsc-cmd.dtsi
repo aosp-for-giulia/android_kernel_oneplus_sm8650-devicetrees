@@ -5396,6 +5396,8 @@
 	oplus,ofp-aod-off-frame-cost = <1>;
 	/* adfr config */
 	oplus,adfr-config = <0xe51>;  // 0b0000'0000'0101'0001
+	/* AA577 backlight levels at 20, 50 and 90 nits for 30, 10 and 1 Hz. */
+	oplus,adfr-sa-brightness-thresholds = <674 1010 1325>;
 	oplus,adfr-test-te-gpio = <&tlmm 85 0>;
 	/* just for qsync enable*/
 	qcom,qsync-enable;
